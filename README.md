@@ -1,6 +1,6 @@
 # Hola, soy Fabián Alexis Bernabé Cruz
 
-**Actuario — Facultad de Ciencias, UNAM (Promedio: 9.50 / 10.0 · Mención Honorífica)**  
+**Actuario — Facultad de Ciencias, UNAM**  
 Especializado en **Machine Learning Aplicado**, **Riesgo Crediticio & IA Explicable (XAI)**, **Finanzas Cuantitativas** y **Modelado Estadístico** con **Python, R y SQL**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabi%C3%A1n_Bernab%C3%A9-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabi%C3%A1n-alexis-bernab%C3%A9-cruz-54814641b/)
@@ -11,8 +11,7 @@ Especializado en **Machine Learning Aplicado**, **Riesgo Crediticio & IA Explica
 
 ### Perfil Profesional
 
-Egresado de la **Licenciatura en Actuaría** por la **Universidad Nacional Autónoma de México (UNAM)** bajo la modalidad de *Alto Rendimiento Académico*. Co-autor de un artículo de investigación sobre la estabilidad de explicaciones locales (**SHAP** y **LIME**) ante técnicas de remuestreo en modelos de riesgo crediticio (**XGBoost** y **Random Forest**).
-
+Egresado de la **Licenciatura en Actuaría** por la **Universidad Nacional Autónoma de México (UNAM)** bajo la modalidad de *Alto Rendimiento Académico*. 
 Experiencia en el ciclo completo de Ciencia de Datos y Modelado Actuarial: preprocesamiento sin *data leakage*, modelos lineales generalizados (GLM), ensambles sensibles a costos, redes neuronales (MLP), validación estadística no paramétrica y explicabilidad regulatoria (XAI).
 
 ---
